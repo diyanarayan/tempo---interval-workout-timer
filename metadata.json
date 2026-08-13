@@ -1,0 +1,6 @@
+{
+  "name": "TEMPO - Interval Workout Timer",
+  "description": "Customizable interval workout timer with large visual display, audio cues, and exercise sequencing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
